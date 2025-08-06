@@ -1,0 +1,1787 @@
+{
+  "intro_text": "Once upon a time...\nthere was a peaceful land where vegetables and fruits lived in harmony — the Kingdom of Salad.\nLife was so flavorful, they didn’t even need dressing.\n\nBut one day, disaster struck.\nThe Pumpkin Clan launched a surprise coup.\nTomato Princess was kidnapped by the sinister King Shin-Pumpkin,\nand the kingdom was chopped into chaos!\n\nThe vegetables trembled.\nThe fruits sobbed, “Please don’t drag us into this…”\n\nBut just when all hope seemed lost,\none brave cucumber stood up.\n\nHis name? Kyuri-man.\nNot the sharpest knife in the drawer, but he's got heart.\nHe’s rarely seen in potato salad, but his courage is seasoned to perfection.\n\nNow, you will become Kyuri-man.\nYou’ll dodge enemies and sharp-tongued insults alike\nto rescue Tomato Princess and restore peace to the Kingdom of Salad!",
+  "chapters": {
+    "1": {
+      "image": "img_1.png",
+      "text": "August, 20XX.\nYou’re almost at the castle town of the Pumpkin Kingdom.\nThe mountain path stretches out quietly ahead... but the air feels a little suspicious.",
+      "choices": [
+        {
+          "text": "Just shout into the air: “Anyone there?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_1.png",
+            "text": "Only your own voice echoes back through the hills.\n“...Anyone there-ere-ere...”\nA nearby crow flies off in a panic.\nKyuri-man, not gonna lie, also flinched a bit.",
+            "lp": 0,
+            "next": "2"
+          }
+        },
+        {
+          "text": "Check your belongings, just in case",
+          "correct": false,
+          "result": {
+            "result_image": "img_1_3.png",
+            "text": "Bread and a canteen: Classic adventure starter pack.\nA candle: Foreshadowing a dark cave? Well-prepared!\nA sword: Of course — you're a warrior!\n...And lastly, a game cartridge.\nWait, what? Why do you even have this?\nAlso, you’re missing the console.",
+            "lp": 0,
+            "next": "1"
+          }
+        },
+        {
+          "text": "Charge forward without thinking. Just go.",
+          "correct": true,
+          "result": {
+            "result_image": "img_1.png",
+            "text": "Kyuri-man turns off his brain and lets his feet do the thinking.\nWhether cucumbers actually have brains remains a mystery.",
+            "lp": 0,
+            "next": "1.5"
+          }
+        }
+      ]
+    },
+    "1.5": {
+      "image": "img_1.5.png",
+      "text": "Suddenly, a strangely mystical pond appears before you.\nThe water is eerily still, yet tiny bubbles occasionally rise to the surface.\nThis is no ordinary pond... probably!",
+      "choices": [
+        {
+          "text": "Toss a stone into the pond",
+          "correct": false,
+          "result": {
+            "result_image": "img_1.5_2.png",
+            "text": "Plop...\nThe pond begins bubbling violently.\nA massive frog surfaces, slick and shiny.\n“I ask thee—was it a golden stone, a silver stone… or just some random pebble?”\n\nKyuri-man: “Uhh... pretty sure it was just a regular one...”\nThe frog silently sinks back into the water.",
+            "lp": 0,
+            "next": "1.5"
+          }
+        },
+        {
+          "text": "Yell out: “Helloooo!”",
+          "correct": false,
+          "result": {
+            "result_image": "img_1.5.png",
+            "text": "Kyuri-man: “HEEEELLLLLLOOOOOOO!!!”\n...\n...\nA gentle breeze is your only reply.",
+            "lp": 0,
+            "next": "1.5"
+          }
+        },
+        {
+          "text": "Drink the pond water",
+          "correct": true,
+          "result": {
+            "result_image": "img_1.5.png",
+            "text": "Gulp, gulp... Huh?\nA cool wave of hydration rushes through your body!\n\uD83E\uDD52 “Cucumbers... are 95% water.\nSo... is this like... drinking myself...? (deep thoughts)”\n\nYou fill your canteen to the brim with this mystical cucumber-essence.",
+            "lp": 0,
+            "next": "2"
+          }
+        }
+      ]
+    },
+    "2": {
+      "image": "img_2.png",
+      "text": "Continuing down the mountain path,\nyou stumble upon what looks like... a fallen persimmon?\nHe mutters faintly, “...water... I need... water...”",
+      "choices": [
+        {
+          "text": "“Yo, you alive, Persimmon dude?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_2.png",
+            "text": "Persimmon: “...Ugh… water… I’m drying out...”\nHe can speak, but he can’t move.\nAt this rate, he’s on the fast track to becoming dried fruit.",
+            "lp": 0,
+            "next": "2"
+          }
+        },
+        {
+          "text": "Generously give him water from your canteen",
+          "correct": true,
+          "result": {
+            "result_image": "img_2.png",
+            "text": "Kyuri-man: “Didn’t I just fill this? That was fast pacing!”\nPersimmon: “Are you a god... or just... a cucumber?”\nHe lives.",
+            "lp": 0,
+            "next": "3"
+          }
+        },
+        {
+          "text": "Post on sns: “Help! A Dying Persimmon!”",
+          "correct": false,
+          "result": {
+            "result_image": "img_2.png",
+            "text": "#StreetFruit #SaveThePersimmon —\nThe post goes viral, but it doesn’t help him much.\nPersimmon: “...likes don’t hydrate me...”\nKyuri-man feels a bit guilty.",
+            "lp": 0,
+            "next": "2"
+          }
+        }
+      ]
+    },
+    "3": {
+      "image": "img_3.png",
+      "text": "\"I'm alive again!!\"\nThe persimmon guy jumps up with surprising energy, like he just evolved from dried fruit to juicy fruit.\n\"I'm Kaki-Taro! You just saved my juicy life, Kyuri Hero!\" His energy is weirdly high.\nStill, he might drop some useful hints if you talk to him...",
+      "choices": [
+        {
+          "text": "Ask for something in return",
+          "correct": true,
+          "result": {
+            "result_image": "img_3.png",
+            "text": "\"In return for saving you, give me some intel!\"\n\nKaki-Taro (whispering): \"I escaped from the Pumpkin Kingdom. That place is bonkers now... even Princess Tomato might be...\"\n\n\"Wait, you're going to rescue her!? Then you should talk to the Garlic Clan pretending to be homeless in town.\"",
+            "lp": 0,
+            "next": "4"
+          }
+        },
+        {
+          "text": "Say a persimmon tongue twister",
+          "correct": false,
+          "result": {
+            "result_image": "img_3.png",
+            "text": "Kaki-Taro: \"...Who are you talking about!? Don’t tell me... it’s YOU?!\"\nKyuri-man: \"No no no, that was just a tongue-twister!\"\nKaki-Taro gets way too worked up and starts launching seeds. No meaningful convo today.",
+            "lp": 0,
+            "next": "3"
+          }
+        },
+        {
+          "text": "Ask: sweet vs. astringent persimmons?",
+          "correct": false,
+          "result": {
+            "result_image": "img_3.png",
+            "text": "Kaki-Taro: \"It’s about soluble vs. insoluble tannins! Eat an astringent one raw and it's a disaster!\"\nKyuri-man: \"We’re getting scientific now… my brain feels astringent too.\"",
+            "lp": 0,
+            "next": "3"
+          }
+        }
+      ]
+    },
+    "4": {
+      "image": "img_4.png",
+      "text": "A fork in the road appears. One path leads to a noisy CITY, the other back to the POND where you got the water.\nThe sign seems sturdy... but it’s clearly wooden. One gust of wind and who knows which way it’ll point?",
+      "choices": [
+        {
+          "text": "Head to the city and look for the Garlic Clan",
+          "correct": true,
+          "result": {
+            "result_image": "img_4.png",
+            "text": "Kyuri-man charges toward the city with renewed vigor!\nTall buildings in the distance... and lots of noise.\nSomething big is definitely waiting there!",
+            "lp": 0,
+            "next": "5"
+          }
+        },
+        {
+          "text": "Go back to the pond again",
+          "correct": false,
+          "result": {
+            "result_image": "img_4.png",
+            "text": "Kyuri-man: \"Did I miss someone’s flag here?\"\nBut nothing’s changed. Just one medaka fish... that kinda seems to be smiling.",
+            "lp": 0,
+            "next": "4"
+          }
+        },
+        {
+          "text": "Can we even trust this sign…?",
+          "correct": false,
+          "result": {
+            "result_image": "img_4.png",
+            "text": "Signboard: \"...How rude! Questioning me!?\" (It talks!)\nKyuri-man: \"Seriously... even this talks now?\"",
+            "lp": 0,
+            "next": "4"
+          }
+        }
+      ]
+    },
+
+    "5": {
+      "image": "img_5.png",
+      "text": "Kyuri-man arrives in a town straight out of the Edo period and gets hyped!\nBut... nobody’s here.\nIt’s so quiet, even the background music gave up.\nIs this a plot point? Or just a budget issue?",
+      "choices": [
+        {
+          "text": "Yell: “The dev didn’t bother drawing any NPCs!”",
+          "correct": false,
+          "result": {
+            "result_image": "img_5.png",
+            "text": "A distant narration whispers…\n“...Correct.”\nKyuri-man hits a meta wall. ",
+            "lp": 0,
+            "next": "5"
+          }
+        },
+        {
+          "text": "Pretend someone’s there and talk anyway",
+          "correct": false,
+          "result": {
+            "result_image": "img_5.png",
+            "text": "\"Heeey, Madam Lettuce!\" …No reply.\nKyuri-man feels kinda proud of how good his voice sounds.",
+            "lp": 0,
+            "next": "5"
+          }
+        },
+        {
+          "text": "Don’t question it—just go inside a shop",
+          "correct": true,
+          "result": {
+            "result_image": "img_5.png",
+            "text": "Inside… someone—or something—is actually there! And it’s a shop!\nTime to look for clues by checking out each one.",
+            "lp": 0,
+            "next": "6"
+          }
+        }
+      ]
+    },
+    "6": {
+      "image": "img_6.png",
+      "text": "The shopkeeper… is it a vegetable? A fruit?\nIt has a human face—but weirdly, it doesn’t feel out of place.\nShopkeeper: “This is an antique shop. Looking for anything in particular?”",
+      "choices": [
+        {
+          "text": "Nothing in particular",
+          "correct": false,
+          "result": {
+            "result_image": "img_6.png",
+            "text": "Shopkeeper: \"Came all this way just to window-shop?\nYou must be the type who fills up on supermarket samples.\"",
+            "lp": 0,
+            "next": "5"
+          }
+        },
+        {
+          "text": "That pair of red boots looks interesting",
+          "correct": false,
+          "result": {
+            "result_image": "img_6.png",
+            "text": "Kyuri-man: \"I’ll take those red boots!\"\nShopkeeper: \"Oh, those are just for display. Custom-sized, too.\"",
+            "lp": 0,
+            "next": "4"
+          }
+        },
+        {
+          "text": "I want that umbrella. No idea why.",
+          "correct": true,
+          "result": {
+            "result_image": "img_6.png",
+            "text": "Kyuri-man: \"I’ll take this umbrella, I guess.\"\nShopkeeper: \"Sure, if you trade me your sword.\"\n\nKyuri-man: \"Wait, that’s my only weapon!\"\nShopkeeper: \"This umbrella prevents sunburn. Defense is the best offense.\"\n\nKyuri-man: \"Deal!\"",
+            "lp": 0,
+            "next": "7"
+          }
+        }
+      ]
+    },
+    "7": {
+      "image": "img_7.png",
+      "text": "He traded his sword for an umbrella. Why? No time to reflect.\nNext shop is run by a stern-looking chestnut dude with wild eyebrows.\nThe place is full of rugged radios and beefy batteries.\nHe eyes Kyuri-man while fiddling with a dial.",
+      "choices": [
+        {
+          "text": "I want that lithium battery",
+          "correct": true,
+          "result": {
+            "result_image": "img_7.png",
+            "text": "Shopkeeper: \"Heh… you’ve got taste. That game you’re holding—is that Dezeni Land?\"\n\nKyuri-man: \"You can tell just from the package…?\"\n\nShopkeeper: \"My favorite character’s in it.\"\nWithout another word, the battery and game are exchanged.",
+            "lp": 0,
+            "next": "8"
+          }
+        },
+        {
+          "text": "Why are you a chestnut?",
+          "correct": false,
+          "result": {
+            "result_image": "img_7.png",
+            "text": "Shopkeeper: \"The very fact that you ask means you still don’t understand the essence of 'kuri'.\"\nKyuri-man: \"I wasn’t trying to go that deep!\"",
+            "lp": 0,
+            "next": "7"
+          }
+        },
+        {
+          "text": "I don’t need anything",
+          "correct": false,
+          "result": {
+            "result_image": "img_7.png",
+            "text": "\"Just browsing, huh?\nThat’s like stripping at a public bathhouse and then saying, ‘Actually, not feeling it today.’\"",
+            "lp": 0,
+            "next": "7"
+          }
+        }
+      ]
+    },
+    "8": {
+      "image": "img_8.png",
+      "text": "Kyuri-man finds a tobacco shop that just feels... nostalgic.\nThe owner is an old prune-faced lady—clearly pickled by life itself.\nNo sign of the Garlic Clan here either.",
+      "choices": [
+        {
+          "text": "Do you know the Garlic Clan?",
+          "correct": false,
+          "result": {
+            "result_image": "img_8.png",
+            "text": "Granny: \"Oh, those smelly fellas?\nThey sometimes loiter in front of my shop, mumbling ‘society’s to blame’ and whatnot.\nBut if I offer tea, they gulp down two cups. They’re sweet at heart, really.\"",
+            "lp": 0,
+            "next": "8"
+          }
+        },
+        {
+          "text": "I don't want anything",
+          "correct": false,
+          "result": {
+            "result_image": "img_8.png",
+            "text": "Granny: \"Nothing, huh? Well, I’m all shriveled up, but you—you’re dried up on the inside.\"\n\n\"You only appreciate salt after you’re dehydrated, dear.\"\n\nLife lesson unlocked (maybe).",
+            "lp": 0,
+            "next": "8"
+          }
+        },
+        {
+          "text": "Ask for cigarettes (just in case)",
+          "correct": true,
+          "result": {
+            "result_image": "img_8.png",
+            "text": "Granny: \"Ah, just ran out of altar candles. I’ll take yours!\"\n\nYou give her the “cigarettes” and receive something that’ll surely be useful later.\n\nNext stop: the bento shop next door!",
+            "lp": 0,
+            "next": "9"
+          }
+        }
+      ]
+    },
+    "9": {
+      "image": "img_10.png",
+      "text": "At the bento shop, a cheerful girl named Momo-chan is lining up lunchboxes.\nStill no Garlic Clan.\nMight as well strike up a convo!",
+      "choices": [
+        {
+          "text": "I’m starving… might faint…",
+          "correct": false,
+          "result": {
+            "result_image": "img_10.png",
+            "text": "Momo-chan: \"So basically you’re setting me up to look like the villain?\nThat tear-jerking tactic doesn’t work on modern girls!\"\nNo bento for you.",
+            "lp": 0,
+            "next": "9"
+          }
+        },
+        {
+          "text": "I’ve never seen such a cute peach before!",
+          "correct": true,
+          "result": {
+            "result_image": "img_10_1.png",
+            "text": "Momo-chan: \"Wha—don’t say that! In this era, you could get reported for that!\"\n\n\"…But you know what? It made me smile. You get a special one!\"\n\n\uD83C\uDF71 You got the Love-Filled Umeboshi Special!",
+            "lp": 0,
+            "next": "10"
+          }
+        },
+        {
+          "text": "Am I your 1,000th customer?",
+          "correct": false,
+          "result": {
+            "result_image": "img_10.png",
+            "text": "Momo-chan: \"What? We’re not that popular!\nAnd customer rewards went out with the Bubble Era!\"",
+            "lp": 0,
+            "next": "9"
+          }
+        }
+      ]
+    },
+    "10": {
+      "image": "img_9.png",
+      "text": "After leaving the bento shop, Kyuri-man finds someone collapsed on the roadside.\nLooks like garlic... Could this be the Garlic Clan!?",
+      "choices": [
+        {
+          "text": "Talk to him",
+          "correct": false,
+          "result": {
+            "result_image": "img_9.png",
+            "text": "Garlic Clan: \"...Kyuri, huh...?\nYou know what I’ve been craving…?\"\n\n\"A CIGARETTEEEEEEE!! \uD83D\uDD25\" ",
+            "lp": 0,
+            "next": "5"
+          }
+        },
+        {
+          "text": "Offer him a cigarette",
+          "correct": true,
+          "result": {
+            "result_image": "img_9_1.png",
+            "text": "Garlic Clan: \"Wait… for real? You’re a saint?\"\nKyuri-man: \"It’s umeboshi-flavored though.\"\nGarlic Clan: \"Sour and spicy… exquisite!\"\n\n\"Oh right, I heard one of our guys is locked up at the magistrate's office.\"\nValuable info acquired!",
+            "lp": 0,
+            "next": "11"
+          }
+        },
+        {
+          "text": "Garlic + tobacco = danger?",
+          "correct": false,
+          "result": {
+            "result_image": "img_9.png",
+            "text": "Garlic Clan: \"...That’s basically telling me to die.\"\nKyuri-man: \"...My bad.\"\n\nGarlic Clan: \"This stench is who I am, man.\"\nThe air gets tense... then relaxes.",
+            "lp": 0,
+            "next": "4"
+          }
+        }
+      ]
+    },
+
+
+    "11": {
+      "image": "img_11.png",
+      "text": "You stood in front of the magistrate’s office, trusting the Garlic Tribe’s info.\nA heavy gate, a side entrance... and a sparrow chirping overhead like it’s trying to say something.\nNow, what do you do?",
+      "choices": [
+        {
+          "text": "Enter through the front gate like a boss",
+          "correct": true,
+          "result": {
+            "result_image": "img_11.png",
+            "text": "Kyuri-man took a deep breath and pushed the big doors open.\nCreak...! Inside stood... a full suit of armor—wait, no, just a statue of General Eggplant!?\n\"Ugh, don't scare me like that. It’s just a prop.\"\nIt’s quiet inside... Let’s tread carefully.",
+            "lp": 0,
+            "next": "12"
+          }
+        },
+        {
+          "text": "Sneak in through the side door",
+          "correct": true,
+          "result": {
+            "result_image": "img_11.png",
+            "text": "The side door was broken. Lucky break!\nKyuri-man slipped in without making a sound.",
+            "lp": 0,
+            "next": "13"
+          }
+        },
+        {
+          "text": "Ask the sparrow overhead",
+          "correct": false,
+          "result": {
+            "result_image": "img_11.png",
+            "text": "Kyuri-man: “Yo, Sparrow! Got any intel?”\nSparrow: “Chirp chirp! Try the right window... chirp... there’s a curry bun on the ground.”\nUh... is that a clue or a snack? Either way, keep an eye on the right.",
+            "lp": 0,
+            "next": "11"
+          }
+        }
+      ]
+    },
+    "12": {
+      "image": "img_12.png",
+      "text": "Inside sat the town magistrate—Cabbage-sama—kneeling formally on tatami mats.\nHis eyes were way too sharp for a veggie... and yet somehow still perfect for a hearty stew.",
+      "choices": [
+        {
+          "text": "Are you imprisoning Garlic folks here?",
+          "correct": true,
+          "result": {
+            "result_image": "img_12_1.png",
+            "text": "Cabbage's brow twitched.\n“Suspicious! Guards, remove this cucumber!”",
+            "lp": 0,
+            "next": "11"
+          }
+        },
+        {
+          "text": "I’m here to rescue Tomato-hime! Please help!",
+          "correct": true,
+          "result": {
+            "result_image": "img_12_1.png",
+            "text": "Cabbage’s eyes snapped open.\n“A rebel, huh? Bold of you to say it out loud! But... still no. Guards, toss him out!”",
+            "lp": 0,
+            "next": "11"
+          }
+        },
+        {
+          "text": "Nice... shiny leaves you’ve got there.",
+          "correct": true,
+          "result": {
+            "result_image": "img_12_1.png",
+            "text": "Cabbage smiled a little, flattered...\nBut quickly returned to his stern face. “Suspicious! Toss him out!”",
+            "lp": 0,
+            "next": "11"
+          }
+        }
+      ]
+    },
+    "13": {
+      "image": "img_13.png",
+      "text": "The side door creaked open.\nThe hallway was bathed in sunset glow, with the faint smell of veggie soup... Must be staff dinner time.",
+      "choices": [
+        {
+          "text": "Quietly open the front sliding door",
+          "correct": false,
+          "result": {
+            "result_image": "img_13.png",
+            "text": "From the other side, a voice rumbled:\n“Should cabbage be in tonight’s stew… or not… that is the question…”\nSeems like a veggie big-shot meeting. Better not barge in. ",
+            "lp": 0,
+            "next": "13"
+          }
+        },
+        {
+          "text": "Wander aimlessly for now",
+          "correct": true,
+          "result": {
+            "result_image": "img_13.png",
+            "text": "As Kyuri-man wandered down the hall, a poster caught his eye:\n“Leek Power-Up Week: +30% nutrients for all leeks!”\nIt seemed pointless... and yet strangely important.\nThen, a suspicious-looking shed came into view.",
+            "lp": 0,
+            "next": "14"
+          }
+        },
+        {
+          "text": "Start cleaning for no reason",
+          "correct": false,
+          "result": {
+            "result_image": "img_13.png",
+            "text": "Kyuri-man grabbed a nearby worn-out broom.\n“...Guess I’ll clean.”\nHe started sweeping with weirdly intense focus.\nSuddenly: “Hey YOU!”\nA pepper-faced officer appeared. “Never seen you before. What department are you with?”",
+            "lp": 0,
+            "next": "13"
+          }
+        }
+      ]
+    },
+    "14": {
+      "image": "img_14.png",
+      "text": "A quiet shed stood before you.\n“Could the Garlic folks be inside...?”\nWhat now?",
+      "choice_image": "img_14_1",
+      "choices": [
+        {
+          "text": "Sneak in quietly",
+          "correct": true,
+          "result": {
+            "result_image": "img_14.png",
+            "text": "The door should’ve been locked... but it opened easily.\nKyuri-man: “Wow, all that tension for nothing.”",
+            "lp": 0,
+            "next": "15"
+          }
+        },
+        {
+          "text": "Sneak in ninja-style through the window",
+          "correct": false,
+          "result": {
+            "result_image": "img_14.png",
+            "text": "“Ninja Art: Slippery Glide—!\"\nWHAM! He smacked his head on the window frame.\nA crow cackled overhead.",
+            "lp": 0,
+            "next": "12"
+          }
+        },
+        {
+          "text": "Dance in front of the shed",
+          "correct": false,
+          "result": {
+            "result_image": "img_14.png",
+            "text": "“Kyuri Break!”\nA strange dance ensued.\nThe door didn’t budge.",
+            "lp": 0,
+            "next": "16"
+          }
+        }
+      ]
+    },
+    "15": {
+      "image": "img_14_1.png",
+      "text": "Inside the shed stood a single, very fancy-looking box.\n“This... feels important.”\nKyuri-man slowly reached toward it...",
+      "choices": [
+        {
+          "text": "Open it gently and check inside",
+          "correct": true,
+          "result": {
+            "result_image": "img_14_2.png",
+            "text": "Click—it opened to reveal a wooden Pass Permit!\n“Sweet! I can pass now! ...Wait, pass where?”",
+            "lp": 0,
+            "next": "16"
+          }
+        },
+        {
+          "text": "Smell it (for some reason)",
+          "correct": false,
+          "result": {
+            "result_image": "img_14_1.png",
+            "text": "Kyuri-man sniffed the box.\n“Hmm... chestnut rice? No... lavender?”\nHe continued enjoying the scent for a while.",
+            "lp": 0,
+            "next": "15"
+          }
+        },
+        {
+          "text": "Post it on social media to go viral",
+          "correct": false,
+          "result": {
+            "result_image": "img_14_1.png",
+            "text": "Posted with the tag: #MysteriousBox #OpeningFeelsLikeCheating\nMinutes later: Account banned for violation.\nSomehow, it still got 10,000 likes.",
+            "lp": 0,
+            "next": "15"
+          }
+        }
+      ]
+    },
+    "16": {
+      "image": "img_16.png",
+      "text": "Red walls. Tiny window. An eerie stillness.\nThe building practically screamed, “Something’s inside!”\nNo key in sight. Is it... inviting you?",
+      "choices": [
+        {
+          "text": "Yell “Hellooo? Anyone there?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_16.png",
+            "text": "Your voice echoed. A chicken responded, “Bawk!”\nThen a roof tile crashed down!\n“Whoa! Voice physics are real here?!”",
+            "lp": 0,
+            "next": "16"
+          }
+        },
+        {
+          "text": "Shout “Open sesame!” at the door",
+          "correct": false,
+          "result": {
+            "result_image": "img_16.png",
+            "text": "Nothing happened.\nApparently, sesame only responds at room temperature.",
+            "lp": 0,
+            "next": "16"
+          }
+        },
+        {
+          "text": "Open the door and go inside",
+          "correct": true,
+          "result": {
+            "result_image": "img_16.png",
+            "text": "Creeeaak—the door revealed a small room filled with... garlic smell!?",
+            "lp": 0,
+            "next": "17"
+          }
+        }
+      ]
+    },
+    "17": {
+      "image": "img_17.png",
+      "text": "At the back of the hut sat a dejected figure behind iron bars.\nWell, not a figure. A full-on garlic-faced guy.\nHe looked starving, reaching desperately toward you.",
+      "choices": [
+        {
+          "text": "Offer him your bento box",
+          "correct": true,
+          "result": {
+            "result_image": "img_17.png",
+            "text": "Tears streaming, he devoured it.\nThen, gasping, he said:\n“...You... you must be Kyuri-man.\nThe rebel code is ‘XYZ’. Don’t forget it... urp.”\nWith a solemn look, he sat back down.",
+            "lp": 0,
+            "next": "18"
+          }
+        },
+        {
+          "text": "Search the room for a key",
+          "correct": false,
+          "result": {
+            "result_image": "img_17.png",
+            "text": "Kyuri-man rummaged around.\nHe found... a used bandage and some suspicious fruit-print underwear.\n“Seriously!?”\nThe garlic guy yelled: “Not the time for that, I’m starving!”",
+            "lp": 0,
+            "next": "17"
+          }
+        },
+        {
+          "text": "Why are you even locked up?",
+          "correct": false,
+          "result": {
+            "result_image": "img_17.png",
+            "text": "Garlic man chuckled hoarsely.\n“...Hiding out at first. But then... I lost my house, my money, my dreams...”\nOof. That hit deeper than expected.",
+            "lp": 0,
+            "next": "17"
+          }
+        }
+      ]
+    },
+    "18": {
+      "image": "img_18.png",
+      "text": "You left the magistrate’s office and returned to town.\nThe rebel code is “XYZ”...\nBut...\n(Where are you even supposed to say that?)\nWhile pondering this, you stood before a liquor shop.",
+      "choices": [
+        {
+          "text": "Enter the liquor shop",
+          "correct": true,
+          "result": {
+            "result_image": "img_18.png",
+            "text": "In RPGs, the best info always comes from bars...\nThis is a liquor shop, but close enough.",
+            "lp": 0,
+            "next": "19"
+          }
+        },
+        {
+          "text": "Talk to an old man passing by",
+          "correct": false,
+          "result": {
+            "result_image": "img_18.png",
+            "text": "“Huh? XYZ? I’m not good with new trends...”\nHe shoved some dango into your hands and wandered off.\n\n[You got: Mitarashi Dango. It has no relevance.]",
+            "lp": 0,
+            "next": "18"
+          }
+        },
+        {
+          "text": "Write “XYZ” on the town bulletin board",
+          "correct": false,
+          "result": {
+            "result_image": "img_18.png",
+            "text": "In that classic story, “XYZ” summons elite helpers.\nYou wrote it boldly.\nMinutes later, a stranger approached.\n“Oh my! You want to join Zundoko Yoga?\nXYZ means ‘Yoga, Zen, Zundoko!’”\nTurns out it was a health club bulletin board...",
+            "lp": 0,
+            "next": "18"
+          }
+        }
+      ]
+    },
+    "19": {
+      "image": "img_19.png",
+      "text": "You entered the shop.\nThe owner, with a face like a bunch of grapes, greeted you cheerfully.\nApparently, this isn’t just a liquor store—it’s a “Liquor and Laughter Theme Park.”\nHow do you break the ice?",
+      "choices": [
+        {
+          "text": "Say “XYZ”",
+          "correct": false,
+          "result": {
+            "result_image": "img_19.png",
+            "text": "The owner blinked.\n“Oh, yeah, yesterday a daikon came in yelling ‘YMCA’ and danced his way out. Hope he’s okay.”\n\nTurns out, “XYZ” is meaningless here...\nWorse—could trigger a grape pun onslaught.",
+            "lp": 0,
+            "next": "20"
+          }
+        },
+        {
+          "text": "I’m just passing by, not buying anything.",
+          "correct": false,
+          "result": {
+            "result_image": "img_19.png",
+            "text": "The owner eyed you.\n“Just browsing? Oh! You must be one of those ‘sniff to get tipsy’ pros! Youth these days...”\nHe brought out a bottle that only emits scent.\nYou quietly backed away.",
+            "lp": 0,
+            "next": "19"
+          }
+        },
+        {
+          "text": "Mind sharing some sake?",
+          "correct": true,
+          "result": {
+            "result_image": "img_19.png",
+           "text": "The owner grinned.\n“Sake, huh? No need to pay. Just give me bread.\nBread is warm... soft... kind to grapes...”\n\nYou exchanged bread for sake.",
+            "lp": 0,
+            "next": "20"
+          }
+        }
+      ]
+    },
+    "20": {
+      "image": "img_20.png",
+      "text": "You stood in front of an old bookstore.\nThe sign said simply: “Books.”\nFrom inside came that nostalgic scent of ink and paper.\nThis place... might actually have a secret.",
+      "choices": [
+        {
+          "text": "Maybe there’s a fun book here…",
+          "correct": true,
+          "result": {
+            "result_image": "img_20.png",
+            "text": "Kyuri-man: “Just a quick peek…”\nHe opened the door.",
+            "lp": 0,
+            "next": "21"
+          }
+        },
+        {
+          "text": "I’ll just browse a bit.",
+          "correct": true,
+          "result": {
+            "result_image": "img_20.png",
+            "text": "Kyuri-man: “Just a quick peek…”\nHe opened the door.",
+            "lp": 0,
+            "next": "21"
+          }
+        },
+        {
+          "text": "Wait... is this place... the HQ?!",
+          "correct": true,
+          "result": {
+            "result_image": "img_20.png",
+            "text": "Trusting your gut, you opened the door...",
+            "lp": 0,
+            "next": "21"
+          }
+        }
+      ]
+    },
+    "21": {
+      "image": "img_21.png",
+      "text": "Inside the shop stood the mandarin-faced owner.\n\nMikan Shopkeeper:\n“…We’re currently conducting a survey.\nCould you tell us the most interesting book you've ever read?”",
+      "choices": [
+        {
+          "text": "“Called a Daikon Actor”",
+          "correct": false,
+          "result": {
+            "result_image": "img_21.png",
+            "text": "The shopkeeper closed his eyes and slowly nodded.\n“...A refined choice. That Chapter 4—had me in tears.”\nHe folded his fan with a snap and smiled gently.\n“Well then, take your time browsing.”",
+            "lp": 0,
+            "next": "21"
+          }
+        },
+        {
+          "text": "“I’ve never read a book.”",
+          "correct": false,
+          "result": {
+            "result_image": "img_21.png",
+            "text": "For a moment, the shopkeeper froze.\nThen he narrowed his eyes and smiled.\n“Then it starts now.”\nHe slammed a thick tome onto the counter.\n“Everyone’s first book is different. This one’s yours.”",
+            "lp": 0,
+            "next": "22"
+          }
+        },
+        {
+          "text": "“XYZ.”",
+          "correct": true,
+          "result": {
+            "result_image": "img_21_2.png",
+            "text": " The shopkeeper’s eyes twitched slightly.\nSilently, he stood and pulled a book from the wall.\n“...This way.”\nThe wall slid open like air itself. A hidden passage appeared.",
+            "lp": 0,
+            "next": "22"
+          }
+        }
+      ]
+    },
+    "22": {
+      "image": "img_22.png",
+      "text": "After passing through the secret passage, a strange building stood alone in the grasslands.\nIts structure was slanted—definitely not a regular house.\n...This must be the rebel HQ.",
+      "choices": [
+        {
+          "text": "Check for a back entrance",
+          "correct": false,
+          "result": {
+            "result_image": "img_22.png",
+            "text": "Around back—just laundry. Military uniforms included.\nBut no back door. Guess you gotta go in from the front. ",
+            "lp": 0,
+            "next": "22"
+          }
+        },
+        {
+          "text": "Yell, “I’m with the rebels!”",
+          "correct": false,
+          "result": {
+            "result_image": "img_22.png",
+            "text": "From inside: “Keep your voice down, you idiot!”\nA few seconds later, a paper airplane dropped from an upstairs window.\nNote: Knock.",
+            "lp": 0,
+            "next": "22"
+          }
+        },
+        {
+          "text": "Gently knock on the door",
+          "correct": true,
+          "result": {
+            "result_image": "img_22.png",
+            "text": " A low voice asked, “Password?”\nYou answered, “XYZ.”\nThe door creaked open slowly.",
+            "lp": 0,
+            "next": "23"
+          }
+        }
+      ]
+    },
+
+    "23": {
+      "image": "img_23.png",
+      "text": "You stepped inside the rebel HQ.\nApparently, a strategy meeting was underway.\nAll eyes locked on you.\n\n“Wait... are you that guy?”",
+      "choices": [
+        {
+          "text": "Yes, I’m the Kyuri-man.",
+          "correct": true,
+          "result": {
+            "result_image": "img_23.png",
+            "text": "The room buzzed.\nSomeone ran off to get General Pommelon.\nYou’re suddenly getting VIP treatment!?",
+            "lp": 0,
+            "next": "24"
+          }
+        },
+        {
+          "text": "Yes, I’m... Neo.",
+          "correct": true,
+          "result": {
+            "result_image": "img_23.png",
+            "text": "Silence.\nOne grape-faced member slowly removed his sunglasses.\n“…That’s from The Matrix.”\nCarrot Advisor: “Still, he totally feels like The Chosen One.”\nMistaken identity = mission success. You're led to the general.",
+            "lp": 0,
+            "next": "24"
+          }
+        },
+        {
+          "text": "Uh... Can I get a café latte here?",
+          "correct": true,
+          "result": {
+            "result_image": "img_23.png",
+            "text": "“Heh, this one’s got jokes,” muttered a grape soldier.\nThe room lightened up.\nThen someone added, “General Pommelon will see you now.”",
+            "lp": 0,
+            "next": "24"
+          }
+        }
+      ]
+    },
+    "24": {
+      "image": "img_24.png",
+      "text": "Pommelon, Supreme Commander of the Rebels:\n“We’re grateful for all you’ve done.\nAnd we all sincerely hope you can rescue the princess.”\n\n…Even though they all look pretty bored.\nWhy is it always you doing the heavy lifting?",
+      "choices": [
+        {
+          "text": "“General, can you come with me?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_24.png",
+            "text": "Pommelon: “...I’m nearing harvest season, you see.\nMy sugar level’s perfect. My netting’s flawless.\nI mustn’t spoil my market debut...”\n\nOne of his staff nodded. “JA called about the shipment.” ",
+            "lp": 0,
+            "next": "25"
+          }
+        },
+        {
+          "text": "“Leave it to me!”",
+          "correct": true,
+          "result": {
+            "result_image": "img_24.png",
+            "text": "The general nodded with satisfaction.\nHe motioned to a woman who looked like a strategy officer.",
+            "lp": 0,
+            "next": "25"
+          }
+        },
+        {
+          "text": "“Why don’t we all charge in together?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_24.png",
+            "text": "General sighed.\n“Grapes have poor vision.\nCarrots fear peeling.\nOnions cry too much to see.\nAnd I... am being shipped.”\n\nThe room was drowned in vegetable logic.",
+            "lp": 0,
+            "next": "25"
+          }
+        }
+      ]
+    },
+    "25": {
+      "image": "img_25.png",
+      "text": "“Critical intel—\nThe royal army has a powerful Watermelon-shaped battle robot.\nAnd our proud Daikon V… is currently unusable due to a missing key.”\nThe female officer smiled gently, but with a hint of guilt.",
+      "choices": [
+        {
+          "text": "“What kind of key is it?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_25.png",
+            "text": "“It’s a wooden handprint.\nBut it’s made from high-tech material!”\n\nWhy design it like that?! Ever heard of backup keys?",
+            "lp": 0,
+            "next": "25"
+          }
+        },
+        {
+          "text": "“Wanna come with me?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_25.png",
+            "text": "“Me? No way... I’ve got Pomodoro meetings all day.”\n\n“25 minutes work, 5 minutes break. That’s my sacred rhythm.\nI’m on a break now, so I’ll just wave you off!”",
+            "lp": 0,
+            "next": "25"
+          }
+        },
+        {
+          "text": "“Is this the key?” (shows wooden handprint)",
+          "correct": true,
+          "result": {
+            "result_image": "img_25.png",
+            "text": "“Yes! That wooden handprint is the Daikon V activation key!\nPlease take it to the hangar on the hill and restart it!”\n\nKyuri-man: “O-oh! (So it’s still me doing it solo, huh...)”",
+            "lp": 0,
+            "next": "26"
+          }
+        }
+      ]
+    },
+    "26": {
+      "image": "img_26.png",
+      "text": "The red dirt path curved into the woods.\nThe hangar was still ahead.\nScattered villages lined the way.\nRumor has it... “The Ghost Banana” of the royal army haunts this area.\nYou walk on in silence.",
+      "choices": [
+        {
+          "text": "Check your items",
+          "correct": false,
+          "result": {
+            "result_image": "img_26.png",
+            "text": "➡\uFE0F You rummage through your pouch.\nInside: water bottle, umbrella, sake, wooden handprint, lithium battery.\nOnly the umbrella could be a weapon... maybe open it for a surprise attack?",
+            "lp": 0,
+            "next": "26"
+          }
+        },
+        {
+          "text": "Check your objectives",
+          "correct": false,
+          "result": {
+            "result_image": "img_26.png",
+            "text": "➡\uFE0F To-Do app:\n✅ Get the wooden key\n\uD83D\uDD32 Reach the hangar and activate the thing\n\uD83D\uDD32 Rescue Princess Tomato from the king’s castle\n\nAlright. Next stop—Daikon V’s hangar!",
+            "lp": 0,
+            "next": "26"
+          }
+        },
+        {
+          "text": "Stop by a village for intel",
+          "correct": true,
+          "result": {
+            "result_image": "img_26.png",
+            "text": "Some info on Daikon V or the ghost banana would be nice!",
+            "lp": 0,
+            "next": "27"
+          }
+        }
+      ]
+    },
+    "27": {
+      "image": "img_27.png",
+      "text": "Down the hill, a strange village appeared—full of massive, colorful mushrooms.\nWelcome to Mushroom Village.\nThe colors are so flashy... it’s almost too suspicious.",
+      "choices": [
+        {
+          "text": "Not a fan of mushrooms—keep walking",
+          "correct": true,
+          "result": {
+            "result_image": "img_27.png",
+            "text": "“I can’t do mushrooms…”\nYou pass the village.\nIn the distance, you think you heard: “Taste the wrath of Enoki!”",
+            "lp": 0,
+            "next": "31"
+          }
+        },
+        {
+          "text": "Try mushroom picking",
+          "correct": false,
+          "result": {
+            "result_image": "img_27.png",
+            "text": "You plucked a small mushroom—\nSuddenly, sirens blared: “Poison mushroom alert!”\nVillagers scolded you: “Start with maitake, newbie!”",
+            "lp": 0,
+            "next": "27"
+          }
+        },
+        {
+          "text": "Talk to a villager",
+          "correct": true,
+          "result": {
+            "result_image": "img_27.png",
+            "text": "An elder mushroom hinted that someone here might’ve piloted Daikon V long ago.\nMaybe you can get some intel.",
+            "lp": 0,
+            "next": "28"
+          }
+        }
+      ]
+    },
+    "28": {
+      "image": "img_28.png",
+      "text": "You were introduced to a mushroom who might have piloted Daikon V.\nBut all you got was “Uhh” and “Hmm…”\nHis memory fog was thick as a fungal cloud.",
+      "choices": [
+        {
+          "text": "“Tell me about Daikon V!”",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "“Uhh…” “Hmm…” “What was it again…”",
+            "lp": 0,
+            "next": "29"
+          }
+        },
+        {
+          "text": "“What’s the ghost banana’s weakness?”",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "“Uhh…” “Hmm…” “What was it again…”",
+            "lp": 0,
+            "next": "29"
+          }
+        },
+        {
+          "text": "Forget it…",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "With a sigh, you left the village.\n“Well... good luck, maybe,” he mumbled behind you.\nYou decided to ignore it.",
+            "lp": 0,
+            "next": "31"
+          }
+        }
+      ]
+    },
+
+    "29": {
+      "image": "img_28.png",
+      "text": "You were introduced to a mushroom who might have piloted Daikon V.\nBut all you got was “Uhh” and “Hmm…”\nHis memory fog was thick as a fungal cloud.",
+      "choices": [
+        {
+          "text": "“Tell me about Daikon V!”",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "“Uhh…” “Hmm…” “What was it again…”",
+            "lp": 0,
+            "next": "30"
+          }
+        },
+        {
+          "text": "“What’s the ghost banana’s weakness?”",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "“Uhh…” “Hmm…” “Maybe it’s tasty if you cook it?”\n…Probably not helpful.",
+            "lp": 0,
+            "next": "30"
+          }
+        },
+        {
+          "text": "Forget it…",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "With a sigh, you left the village.\n“Well... good luck, maybe,” he mumbled behind you.\nYou decided to ignore it.",
+            "lp": 0,
+            "next": "31"
+          }
+        }
+      ]
+    },
+    "30": {
+      "image": "img_28.png",
+      "text": "You were introduced to a mushroom who might have piloted Daikon V.\nBut all you got was “Uhh” and “Hmm…”\nHis memory fog was thick as a fungal cloud.",
+      "choices": [
+        {
+          "text": "“Tell me about Daikon V!”",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "“Uhh…” “Hmm…” “It’s the yellow button to start it, I think.”\nYES. A real answer!",
+            "lp": 0,
+            "next": "31"
+          }
+        },
+        {
+          "text": "“What’s the ghost banana’s weakness?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "“Uhh…” “Hmm…” “Might taste good grilled…”\nAgain—not helpful.",
+            "lp": 0,
+            "next": "30"
+          }
+        },
+        {
+          "text": "Forget it…",
+          "correct": true,
+          "result": {
+            "result_image": "img_28.png",
+            "text": "With a sigh, you left the village.\n“Well... good luck, maybe,” he mumbled behind you.\nYou decided to ignore it.",
+            "lp": 0,
+            "next": "31"
+          }
+        }
+      ]
+    },
+    "31": {
+      "image": "img_31.png",
+      "text": "You’ve arrived at the gates of Peanut Village. The peanut-shaped houses stand tall, as if hiding inside their shells. A toasty, nutty aroma drifts through the entrance.",
+      "choices": [
+        {
+          "text": "Knock on one of the houses",
+          "correct": true,
+          "result": {
+            "result_image": "img_31_2.png",
+            "text": "The door creaks open. Out steps Elder Peanut, bundled in his shell, with his whole family behind him.\n“You know your snacks, boy?” he asks—and then launches into a 20-minute lecture on peanut skins.",
+            "lp": 0,
+            "next": "32"
+          }
+        },
+        {
+          "text": "Visit the village market",
+          "correct": false,
+          "result": {
+            "result_image": "img_31.png",
+            "text": "Drawn by the smell, you peek at the food stalls. \"Curry-flavored peanuts,\" \"Smoked peanuts\"—the works.\nAfter some samples, your energy mysteriously feels a bit restored.",
+            "lp": 0,
+            "next": "31"
+          }
+        },
+        {
+          "text": "Leave the village",
+          "correct": true,
+          "result": {
+            "result_image": "img_31.png",
+            "text": "Your belly and heart full of peanuts, you leave quietly.\n“Come back any time, peany-time~!” someone calls out behind you. You walk on, enveloped in a nutty afterglow.",
+            "lp": 0,
+            "next": "101"
+          }
+        }
+      ]
+    },
+    "32": {
+      "image": "img_31_2.png",
+      "text": "The family greets you with smiles—but their replies are vague.\n“So… why are you here?”\nNo help, no items. Just soft, warm air.\nMaybe… this was a detour.",
+      "choices": [
+        {
+          "text": "Tap one of the kids on the head",
+          "correct": true,
+          "result": {
+            "result_image": "img_31_2.png",
+            "text": "Following the old tales, you lightly pat a child’s head.\nInstantly, smiles vanish.\n“That might’ve been okay in Showa, but in Reiwa… it’s a no-go.”\nYou’re silently kicked out.",
+            "lp": 0,
+            "next": "31"
+          }
+        },
+        {
+          "text": "Perform a dumb joke",
+          "correct": true,
+          "result": {
+            "result_image": "img_32_2.png",
+            "text": "Cucumberman suddenly shouts:\n“Doesn’t matter! Peanut punch!!”\nAdults chuckle awkwardly.\nBut the kid?\n“Ahahahahaha!!”\nHe bursts into laughter, eyes leaking tears—or wait, are those peanuts?!\nYou’ve obtained a snack!",
+            "lp": 0,
+            "next": "33"
+          }
+        },
+        {
+          "text": "Leave the house",
+          "correct": true,
+          "result": {
+            "result_image": "img_31_2.png",
+            "text": "Stepping outside, a breeze carries a whiff of roasted peanuts.\n“...Wait, why did I come here again?”\nYou tilt your head and continue onward.",
+            "lp": 0,
+            "next": "31"
+          }
+        }
+      ]
+    },
+    "33": {
+      "image": "img_33.png",
+      "text": "Past the grass, a suspicious shack appears.\nIt screams: “Top-ranked home to get wrecked in RPGs!”\nStill, something’s calling you in.\nTop-tier sketchy vibes.",
+      "choices": [
+        {
+          "text": "Enter the shack",
+          "correct": true,
+          "result": {
+            "result_image": "img_33.png",
+            "text": "You creak open the fragile door.\nA whiff of vegetables, dusty air, and… a carrot-shaped elder sitting calmly on a tatami mat.",
+            "lp": 0,
+            "next": "34"
+          }
+        },
+        {
+          "text": "Shout “Anyone home?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_33.png",
+            "text": "“Helloooo? Anyone living here?”\nNo answer.\nBut wait… from inside, a low muttering.\nSpooked, you back away.\nSomeone’s in there—but who?",
+            "lp": 0,
+            "next": "33"
+          }
+        },
+        {
+          "text": "Take another route",
+          "correct": true,
+          "result": {
+            "result_image": "img_33.png",
+            "text": "Skip mode activated!\nYou coolly turn back, confident that this shack holds only pain.\n“Hey! Don’t ignore me!!” a voice snaps from inside.\n...Nope, just your imagination.\nYou vanish into the brush, caught between guilt and comedy.",
+            "lp": 0,
+            "next": "101"
+          }
+        }
+      ]
+    },
+    "34": {
+      "image": "img_34.png",
+      "text": "“…Need… a drink…”\nThe old carrot murmurs, occasionally talking to himself.\nAn empty plate, a dry sake bottle, and a faintly fermented smell.\nWhat will you do?",
+      "choices": [
+        {
+          "text": "“What are you doing here?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_34.png",
+            "text": "“Here…?” he mumbles. Then silence.\nSeconds later—“Sake…”\nThat’s all.\nNo conversation happening today.",
+            "lp": 0,
+            "next": "31"
+          }
+        },
+        {
+          "text": "“You know Daikon V?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_34.png",
+            "text": "You ask about Daikon V.\nHis eyes flash wide. Something’s about to happen…?\nBut then: “Sake…”\nHe scratches his carrot head. “No sake… can’t talk…”",
+            "lp": 0,
+            "next": "33"
+          }
+        },
+        {
+          "text": "Offer him some sake",
+          "correct": true,
+          "result": {
+            "result_image": "img_34_2.png",
+            "text": "You gently place a sake bottle before him.\n“Ugh… tastes like tears…”\nOne sip, and he’s moved.\n“I’ve waited so long for this moment!”\nHe dances with joy—the “Drunken Carrot Waltz.”\nWith BGM.\nHe’s clearly satisfied.n",
+            "lp": 0,
+            "next": "35"
+          }
+        }
+      ]
+    },
+    "35": {
+      "image": "img_34_2.png",
+      "text": "He’s in a great mood now.\nTime to ask about Daikon V.\nBut… who even is this guy?\nWhy’s he living in a shack waiting for booze?",
+      "choices": [
+        {
+          "text": "“Do you know Daikon V?”",
+          "correct": false,
+          "result": {
+            "result_image": "img_34_2.png",
+            "text": "“So you're the famous Kyuri-man!”\nhe roars.\n“Head to the cave up ahead! Daikon V awaits!”\n...Well yeah, that was the plan anyway.",
+            "lp": 0,
+            "next": "35"
+          }
+        },
+        {
+          "text": "Leave the shack",
+          "correct": true,
+          "result": {
+            "result_image": "img_34_2.png",
+            "text": "You rise quietly.\n“Hold it right there!”\nThe carrot grandpa chases you down.\n“At least a toast—just one sip!!”\nYou hate alcohol, so you flee.",
+            "lp": 0,
+            "next": "101"
+          }
+        },
+        {
+          "text": "Give him peanuts too",
+          "correct": true,
+          "result": {
+            "result_image": "img_35_2.png",
+            "text": "“Yes! Booze needs snacks!”\nHe digs under the table.\n“Brave one… take this!”\nHe gives you a light saber.\n“Should be handy. But bring your own lithium battery!”",
+            "lp": 0,
+            "next": "36"
+          }
+        }
+      ]
+    },
+    "36": {
+      "image": "img_36.png",
+      "text": "The forest grows darker and colder. It feels like a ghost banana could jump out any second.\nBut worry not—your lightsaber is locked and loaded with a lithium battery.",
+      "choices": [
+        {
+          "text": "Draw your lightsaber and pose heroically",
+          "correct": true,
+          "result": {
+            "result_image": "img_36.png",
+            "text": "With a dramatic vwoom, the lightsaber lights up, cutting a glowing line through the forest.\n…And then… nothing. No monsters. Not even a bird.\nYou stay in your cool battle stance—until your leg cramps. Epic pose, epic fail.",
+            "lp": 0,
+            "next": "37"
+          }
+        },
+        {
+          "text": "Shout “Banana, show yourself!”",
+          "correct": true,
+          "result": {
+            "result_image": "img_36.png",
+            "text": "“Banana, show yourself!!” you shout into the void.\nThe forest twitches—was that something? No, just wind.\nYou swear you hear whispers: “Who was that…?” from distant shadows.\nEmbarrassed, you walk on, hoping no one heard you.",
+            "lp": 0,
+            "next": "37"
+          }
+        },
+        {
+          "text": "Put a leaf on your head",
+          "correct": true,
+          "result": {
+            "result_image": "img_36.png",
+            "text": "You slap a big leaf on your head.\n“Forest camo mode!” you say.\nReality check: You look like a walking pile of leaves.\nA bird gives you a long, confused stare.\nYou sigh and take it off. “Needs more impact,” you mutter.\n\n",
+            "lp": 0,
+            "next": "37"
+          }
+        }
+      ]
+    },
+    "37": {
+      "image": "img_37.png",
+      "text": "Suddenly, a chilling banana stench fills the air—\nThey’re here! The Ghost Banana Squad!\nFive of them. Peeled. Furious. Glowing red eyes and jagged teeth.\nNo more snack-time vibes—this is full-on battle mode.\nTime to light up that saber!",
+      "choices": [
+        {
+          "text": "Fight with your lightsaber",
+          "correct": true,
+          "result": {
+            "result_image": "img_37_2.png",
+            "text": "With a WHOOM, your saber lights up the night!\n“Cucumber Breathing, Third Form: The Spiral Slice!!”\nBut before the line’s even done, the ghost bananas are chopped like fruit salad.\nYou recycle the banana slices into steamed banana buns,\nand stash the peels in your bag—for sustainability, of course.\nEco-warrior Kyuri-man, reporting for duty!",
+            "lp": 0,
+            "next": "38"
+          }
+        }
+        ]
+    },
+    "101": {
+      "image": "img_36.png",
+      "text": "The forest grows darker and colder the deeper you go.\nThe wind whispers ominously—feels like a ghost banana could jump out at any moment.\nBut no worries—you tucked the yellow umbrella into your belt earlier.\n…Can you really fight with that?",
+      "choices": [
+        {
+          "text": "Draw the yellow umbrella and strike a pose",
+          "correct": true,
+          "result": {
+            "result_image": "img_36.png",
+            "text": "Kyuri-man draws the umbrella with flair…\nAnd… nothing happens.\nThe forest rustling? Just the wind.\nHe’s hyped up and shouting “Come at me!!” — but not even a bird reacts.\nHe holds the pose for so long… he gets a leg cramp.\nNow he's sore for no reason.",
+            "lp": 0,
+            "next": "102"
+          }
+        },
+        {
+          "text": "Shout “Come out, bananas!”",
+          "correct": true,
+          "result": {
+            "result_image": "img_36.png",
+            "text": "“Come out, bananas!!” you yell.\nThe forest seems to flinch… but it was just the breeze.\nSomewhere in the distance, you think you hear “Who said that…?”\nProbably forest animals whispering.\nThe silence returns, and a tinge of embarrassment lingers.\n“Hope no one heard that…” you mumble, moving on.",
+            "lp": 0,
+            "next": "102"
+          }
+        },
+        {
+          "text": "Put a big leaf on your head",
+          "correct": true,
+          "result": {
+            "result_image": "img_36.png",
+            "text": "You grab a leaf from the roadside and place it on your head.\n“Forest camouflage mode,” Kyuri-man claims.\nBut to everyone else? Just a cucumber covered in leaves.\nHe stands still… and nothing happens.\nA nearby bird stares silently, clearly judging.\n“Needs more flair,” he mutters, quietly removing the leaf.",
+            "lp": 0,
+            "next": "102"
+          }
+        }
+      ]
+    },
+    "102": {
+      "image": "img_37.png",
+      "text": "A sinister banana stench wafts from the forest…\nHere they come: the Ghost Banana Squad!!\nGlowing eyes, jagged teeth, and pure fury.\nFive of them! And fully peeled!\nThey are NOT in snack-time mode.\nThis is full-on fight mode.\n\nKyuri-man shouts:\n“No choice now... Yellow umbrella—OPEN!!”",
+      "choices": [
+        {
+          "text": "Fight with the yellow umbrella",
+          "correct": true,
+          "result": {
+            "result_image": "img_37.png",
+            "text": "Kyuri-man raises the umbrella high!\n“Cucumber Style—Form Three: Sliced Ring Dance!!”\nBut before he can even finish the line…\nCRACK! —the ghost bananas destroy the umbrella instantly.\nHe’s surrounded. Game over.\n\n…You might need a real weapon for this.",
+            "lp": -3,
+            "next": "102"
+          }
+        }
+      ]
+    },
+    "38": {
+      "image": "img_38.png",
+      "text": "At last… this cave is the hangar of Daikon V.\nYou’ve come so far.\nIs the legendary robot really inside?\nYou feel both excitement and tension.\nNo time to hesitate—Tomato-hime needs you!\nStep into the darkness. Claim your hope.",
+      "choices": [
+        {
+          "text": "Charge into the cave!",
+          "correct": true,
+          "result": {
+            "result_image": "img_38.png",
+            "text": "Just as you reach out to enter, the air trembles—\n“...Wait, did something just move?”",
+            "lp": 0,
+            "next": "39"
+
+          }
+        }
+      ]
+    },
+    "39": {
+      "image": "img_39.png",
+      "text": "Bananas. Ghost bananas. A banana hellscape.\n“This isn’t an all-you-can-eat buffet… this is war.”\nYou nearly step back—but no. You clench your jaw.\nYou can’t let Tomato-hime down.\n“…Guess I’ve got no choice!”\nZWAASH! Your blade gleams in the darkness.\nAlone, standing at the cave’s edge…\nKyuri-man prepares for battle!",
+      "choices": [
+        {
+          "text": "Fight with your lightsaber",
+          "correct": true,
+          "result": {
+            "result_image": "img_39_2.png",
+            "text": "Suddenly—\n“Finally! My turn!”\n“Kyuri-man! We’ve got your back!”\nCharging in with heroic timing: the rebel Garlic Tribe!\nSo they do more than smoke and eat bento, huh?\n“We’re with you! Go get Daikon V!”",
+            "lp": 0,
+            "next": "40"
+
+          }
+        }
+      ]
+    },
+    "40": {
+      "image": "img_40.png",
+      "text": "Deep inside the cave, you find a massive door.\nAt its center: a strangely shaped slot…\nWait—didn’t you grab something back at the magistrate’s office?\nBut beware: one wrong move could trigger a deadly trap…",
+      "choices": [
+        {
+          "text": "Insert the wooden pass",
+          "correct": true,
+          "result": {
+            "result_image": "img_40_2.png",
+            "text": "“So this is what it was for!”\nYou slot it in carefully. Click.\nA green light blinks on, and the door creaks open.\nA glowing hallway stretches beyond.\n“Heck yeah! It passed—just like a pass!”\nYou grin, proud of your dumb pun, and strut onward.",
+            "lp": 0,
+            "next": "41"
+          }
+        },
+        {
+          "text": "Try pressing it in by hand",
+          "correct": true,
+          "result": {
+            "result_image": "img_40_3.png",
+            "text": "The moment it clicks in—\nWEE-OOO WEE-OOO\n“Intruder detected. Self-destruct activated.”\nA cold female AI voice fills the cave.\n“Thank you for visiting. This facility will now explode in 5 seconds.”\n“W-Wait—nooooooo!”\nKABOOM!",
+            "lp": -3,
+            "next": "40"
+          }
+        },
+        {
+          "text": "Insert a banana peel",
+          "correct": true,
+          "result": {
+            "result_image": "img_40_3.png",
+            "text": "The moment it clicks in—\nWEE-OOO WEE-OOO\n“Intruder detected. Self-destruct activated.”\nA cold female AI voice fills the cave.\n“Thank you for visiting. This facility will now explode in 5 seconds.”\n“W-Wait—nooooooo!”\nKABOOM!",
+            "lp": -3,
+            "next": "40"
+          }
+        }
+      ]
+    },
+    "41": {
+      "image": "img_41.png",
+      "text": "Inside the cockpit, three big buttons appear:\nRed. Blue. Yellow.\nOne starts the robot.\nThe others? Probably explode it.\nChoose wisely, Kyuri-man…",
+      "choices": [
+        {
+          "text": "\uD83D\uDD34 Press the red button",
+          "correct": true,
+          "result": {
+            "result_image": "img_41_2.png",
+            "text": "Red lights start blinking.\n“Warning: Self-destruct sequence initiated. 5… 4… 3…”\n“AHHHH!”\nBOOM\n—GAME OVER—\nYou’ve turned into neither a hero… nor a pickle.",
+            "lp": -3,
+            "next": "41"
+          }
+        },
+        {
+          "text": "\uD83D\uDD35 Press the blue button",
+          "correct": true,
+          "result": {
+            "result_image": "img_41_2.png",
+            "text": "Red lights start blinking.\n“Warning: Self-destruct sequence initiated. 5… 4… 3…”\n“AHHHH!”\nBOOM\n—GAME OVER—\nYou’ve turned into neither a hero… nor a pickle.",
+            "lp": -3,
+            "next": "41"
+          }
+        },
+        {
+          "text": "\uD83D\uDFE1 Press the yellow button",
+          "correct": true,
+          "result": {
+            "result_image": "img_41_3.png",
+            "text": "The machine hums. Panels light up.\n“Daikon V activation confirmed. Energy at 100%.”\n“Begin piloting, Kyuri-man.”\nIT’S ALIVE!!\nThe adventure powers forward!",
+            "lp": 0,
+            "next": "42"
+          }
+        }
+      ]
+    },
+    "42": {
+      "image": "img_42.png",
+      "text": "Daikon V, the giant robot.\nThe cockpit is… chaos.\nMystery switches, rotating dials, buttons that look like chocolate…\nYou stare, overwhelmed.\nWhere’s the weapon? Can it run? Can it fly!?",
+      "choices": [
+        {
+          "text": "Look for the punch button",
+          "correct": false,
+          "result": {
+            "result_image": "img_42.png",
+            "text": "“This big red one must be punch…”\n…Nope. It dispenses tea.\nYou try the grip—\n“Temperature: lukewarm.”\nIs this a robot or a retro kitchen appliance!?",
+            "lp": 0,
+            "next": "42"
+          }
+        },
+        {
+          "text": "Look for the beam cannon",
+          "correct": false,
+          "result": {
+            "result_image": "img_42.png",
+            "text": "“Beam! Where’s the beam!?”\nYou mash a series of sparkly buttons.\nLights flash. Disco music blares.\n“PARTY MODE: ON”\nLaser light show erupts. Forest squirrels scatter.\n(This isn’t a battle robot—it’s a party prop.)",
+            "lp": 0,
+            "next": "42"
+          }
+        },
+        {
+          "text": "Look for the manual",
+          "correct": true,
+          "result": {
+            "result_image": "img_42.png",
+            "text": "Staying calm, you check under the seat… bingo.\nA tattered booklet.\nInside:\n“Voice command ready! Just say what you want!”\n(Seriously?)\n“Say ‘Fire beam’ to shoot. Say ‘Jump’ to jump.”\nSo what are all these buttons for…?",
+            "lp": 0,
+            "next": "43"
+          }
+        }
+      ]
+    },
+    "43": {
+      "image": "img_43.png",
+      "text": "RUMBLE RUMBLE\nFrom the depths of the forest—\nWatermelon Robots!!\nRed glowing eyes. Zigzag mouths twitching with rage.\nThere’s… hundreds? Thousands!?\nSticky red oil oozes from their joints.\nIt’s go time.",
+      "choices": [
+        {
+          "text": "Punch them!",
+          "correct": true,
+          "result": {
+            "result_image": "img_43_2.png",
+            "text": "You shout:\n“PUNCH THEM!”\nBOOOOOOM!\nDaikon V’s mighty fist rockets forward,\nsmashing a Watermelon Robot to juicy smithereens.\nOne hit. One KO.\nThis robot’s OP.",
+            "lp": 0,
+            "next": "44"
+
+          }
+        }
+      ]
+    },
+    "44": {
+      "image": "img_47_4.png",
+      "text": "The melon horde advances.\nThey’re going for a numbers win—\nToo bad for them!\n\nDaikon V’s chest (or face?) armor opens…\nLight gathers. Energy hums.\n\nNo mercy now!",
+      "choices": [
+        {
+          "text": "Fire the beam cannon!",
+          "correct": true,
+          "result": {
+            "result_image": "img_44.png",
+            "text": "“DAIKON BEAM, FIRE!!”\nLight builds around the mouth…\nZGYAAA!! A powerful beam blasts out!\nThe lead watermelon bot takes a direct hit—\nSPLAT!!",
+            "lp": 0,
+            "next": "45"
+
+          }
+        }
+      ]
+    },
+    "45": {
+      "image": "img_44_2.png",
+      "text": "BOOOOM!! Daikon-V unleashes its wrath! Annihilate the evil watermelon army!!",
+      "choices": [
+        {
+          "text": "Wipe them out!",
+          "correct": true,
+          "result": {
+            "result_image": "img_45.png",
+            "text": "BOOOOOOM!!\nA furious energy blast tears through the Watermelon Robot army!\nIn the blink of an eye, red-and-black melon bodies burst like fireworks.\nThe aftermath?\nA battlefield turned watermelon disaster zone—\nIt looked less like a war… and more like a tragic summer picnic in a public hall.",
+            "lp": 0,
+            "next": "46"
+
+          }
+        }
+      ]
+    },
+    "46": {
+      "image": "img_42.png",
+      "text": "The battle ends. The forest is silent once more.\nDaikon V stomps forward with heavy, determined steps.\nAnd suddenly, a thought strikes you:\n\n“…Wait, can this thing fly?”\n\nYou recall the line from the manual:\n\"It can do pretty much anything.\"",
+      "choices": [
+        {
+          "text": "Fly to the castle!",
+          "correct": true,
+          "result": {
+            "result_image": "img_45_2.png",
+            "text": "The moment Kyuri-man says it—\nMassive jets ignite beneath Daikon V’s feet!\nZUZUZUZUZUZZZZZAAAAAAN!!!\nA thunderous vertical launch leaves a crater behind.\nBehold… the flying root vegetable has taken off!\nYou soar over the forest, and in the distance…\nThe red-roofed castle appears.",
+            "lp": 0,
+            "next": "47"
+
+          }
+        }
+      ]
+    },
+    "47": {
+      "image": "img_47.png",
+      "text": "There it is…\nA red spiky rooftop, unnecessary towers, and full-on evil lair aesthetic.\nThat’s it. The Pumpkin Kingdom’s castle.\n\nDaikon V’s AI scans it.\n“Based on structure analysis… the princess is likely in the underground chamber or the top tower.”\n\nKyuri-man clenches his fist with determination.",
+      "choices": [
+        {
+          "text": "Charge straight in!",
+          "correct": true,
+          "result": {
+            "result_image": "img_47_2.png",
+            "text": "“CHAAARGE!!”\nDaikon V blasts toward the castle at full speed!\nBut wait—can’t risk hurting the princess…\nSo the target is… the pumpkin warehouse out back!\n\nKRAAAAAAASH!!\nA massive door shatters, and pumpkins go flying like confetti.",
+            "lp": 0,
+            "next": "48"
+
+          }
+        }
+      ]
+    },
+    "48": {
+      "image": "img_48.png",
+      "text": "While Daikon V blasts beams outside, the pumpkin soldiers panic.\nNow’s your chance!\nInside the dim castle, an eggplant guard stands watch.\nBehind him… a red curtain.\n\nShe must be in there.",
+      "choices": [
+        {
+          "text": "Challenge the guard",
+          "correct": false,
+          "result": {
+            "result_image": "img_48.png",
+            "text": "Kyuri-man prepares to fight…\nBut this guy looks like full-on bruiser type.\nIf he yells, reinforcements will show up.\n“Nope nope nope!”\nYou slowly lower your guard.\nCourage is great, but so is strategy.",
+            "lp": 0,
+            "next": "48"
+          }
+        },
+        {
+          "text": "Wait for the eggplant to leave",
+          "correct": false,
+          "result": {
+            "result_image": "img_48.png",
+            "text": "You hide behind a pillar, hoping he’ll walk away.\n…5 minutes… 15 minutes… 30 minutes…\nStill there.\nIn fact, he looks even more relaxed now.\n“Ugh, this was a waste of time…”\nYour butt hurts. Time to think of another plan.",
+            "lp": 0,
+            "next": "48"
+          }
+        },
+        {
+          "text": "Throw a banana peel",
+          "correct": true,
+          "result": {
+            "result_image": "img_48_2.png",
+            "text": "The legendary item from the Ghost Banana fight!\nYou toss the peel with style—\nSLIP! KRAKABOOM!\nThe eggplant does a full action-movie flip and crashes hard.\n“Haven’t seen a fall that good since Mario Kart…”\nThe noise was loud, but no one seems to have noticed.\nNow’s your chance!",
+            "lp": 0,
+            "next": "49"
+
+          }
+        }
+      ]
+    },
+    "49": {
+      "image": "img_49.png",
+      "text": "Beyond the curtain lies a softly lit room.\nOn the bed, looking straight at you…\nThe Princess Tomato.\n\nYou rush over.\nShe smiles in relief, then frowns slightly.\n\n“Thank you… but it’s not over yet.\nTo truly bring peace… you must defeat the King.”",
+      "choices": [
+        {
+          "text": "Head to the final battle",
+          "correct": true,
+          "result": {
+            "result_image": "img_49.png",
+            "text": "“Wait for me, Princess. I’ll be back.”\nWithout looking back, Kyuri-man marches to the final door.\nThis is where it began.\nAnd this is where it ends.\n\nKing Pumpkin…\nGet ready.\nI’m bringing springtime to this vegetable world!",
+            "lp": 0,
+            "next": "50"
+
+          }
+        }
+      ]
+    },
+    "50": {
+      "image": "img_50.png",
+      "text": "A heavy door creaks open.\n\nYou step into the throne room.\nAnd there he is…\nRound as a pumpkin. Grumpy as a pumpkin.\nThe one and only—King Pumpkin Supreme!!\n\n“You dare enter here!?”\n“You stole the princess, wrecked my castle, tripped my eggplant soldier!?”\n\nHis eyes flash with fury.\nBehind him, a row of silent, sunglasses-wearing Eggplant Guards await your move.",
+      "choices": [
+        {
+          "text": "Face the king!",
+          "correct": true,
+          "result": {
+            "result_image": "img_50_2.png",
+            "text": "Tension fills the air…\nBut wait, this world has a unique rule—\n\nThe final battle… is Rock-Paper-Scissors.\n(A nod to the Famicom original? A meta whisper floats by.)\nNo matter. The King cracks his knuckles.\n\n“Prepare yourself, cucumber…”",
+            "lp": 0,
+            "next": "51"
+
+          }
+        }
+      ]
+    },
+    "51": {
+      "image": "img_51.png",
+      "text": "King Pumpkin steps forward, voice deep and menacing.\n“In the name of the crown, I will not lose!!”\n\nYou clench your fist.\nThis isn’t just luck.\nThis… is mind reading.",
+      "choices": [
+        {
+          "text": "✊ Throw Rock",
+          "correct": false,
+          "result": {
+            "result_image": "img_51_2.png",
+            "text": "King: “Hah. Rock, huh… sensing the strength of a king, are we?”\n\n——Draw!!\n\nFists clash in the air!\nThe King flinches slightly, but grins.\n“Fine then. One more round. I’ll crush your luck next time!”",
+            "lp": 0,
+            "next": "48"
+          }
+        },
+        {
+          "text": "✌\uFE0F Throw Scissors",
+          "correct": true,
+          "result": {
+            "result_image": "img_51_2.png",
+            "text": "“Scissors!? Fool!!”\n\nKing Pumpkin smashes his giant fist—Rock!!\nYour hand swings through empty air.\nYour vision… fades into banana-colored haze.",
+            "lp": -3,
+            "next": "51"
+          }
+        },
+        {
+          "text": "✋ Throw Paper",
+          "correct": true,
+          "result": {
+            "result_image": "img_51_2.png",
+            "text": "Calmly, confidently, you extend Paper.\n\n“W-What!? PAPER!?”\n\nHis hand… Rock.\n\n——It’s over.\nYou win!!",
+            "lp": 0,
+            "next": "52"
+
+          }
+        }
+      ]
+    },
+    "52": {
+      "image": "img_52.png",
+      "text": "The moment your hands clashed, everything fell silent.\n\n“…I have lost,”\nKing Pumpkin bows deeply.\nGone is the fury—left behind are regret… and a strange peace.\n\n“Do what you will… roast me, stew me… it’s over.”\nHis heavy voice echoes across the throne room.\n\nBut your mind wanders...\n\n…Roasted pumpkin… sweet and fluffy…\n…Stewed pumpkin… rich and tasty…\n\nTempting, but—",
+      "choices": [
+        {
+          "text": "Forgive the Pumpkin King \uD83C\uDF83",
+          "correct": true,
+          "result": {
+            "result_image": "img_52.png",
+            "text": "…Nah.\n\n“If pumpkins disappeared from Halloween, the kids would cry.”\n\nYou gently rest a hand on his shoulder.\n“If you’re truly sorry, you can always start again.”\n\nHe trembles.\n“Why… why such kindness…?”\n\n“We’re all veggies. Born from the same soil.”\n\nA single pumpkin seed rolls down his cheek—\nA tear… or a snack?",
+            "lp": 0,
+            "next": "53"
+
+          }
+        }
+      ]
+    },
+    "53": {
+      "image": "img_53.png",
+      "text": "Princess Tomato:\n“Kyuri-man… Thank you. From the bottom of my heart.”\n\n“Because of your courage, our kingdom is safe—\nand the smiles of children around the world are protected.”\n\n“You didn’t just fight.\nYou showed kindness, even to the King.\nYou embraced his weakness, his sorrow.”\n\n“I was deeply moved by your compassion.”",
+      "choices": [
+        {
+          "text": "Next",
+          "correct": true,
+          "result": {
+            "result_image": "img_53.png",
+            "text": "“Ending things with empathy, not violence…\nIt’s rare. And it’s powerful.\nYou showed us that.”\n\n“Please don’t forget this day.\nI never will. I’ll remember you, always.”\n\n",
+            "lp": 0,
+            "next": "100"
+
+          }
+        }
+      ]
+    },
+    "100": {
+      "image": "img_final.png",
+      "text": "\uD83E\uDD57✨ Joy returns to the Salad Kingdom.\nPrincess Tomato. General Longmelon. Kaki-tarou.\nAnd the ever-reliable Daikon V…\n\nEveryone will remember this day forever.\n\nAnd so—\nUntil your next adventure begins…\n\nThe veggie world continues to grow strong and happy.\n\n\uD83C\uDF60\uD83C\uDF45\uD83E\uDD63\n\nTHE END",
+      "button_label_c": "▶終わり / END",
+      "choices": []
+
+    }
+  }
+}
